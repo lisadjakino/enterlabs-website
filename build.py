@@ -1974,6 +1974,7 @@ def copy_static() -> None:
     DIST.mkdir()
     shutil.copytree(ROOT / "public" / "assets", DIST / "assets")
     shutil.copytree(ROOT / "public" / "fonts", DIST / "fonts")
+    shutil.copytree(ROOT / "public" / "connect" / "claudio", DIST / "connect" / "claudio")
     css_dir = DIST / "css"
     js_dir = DIST / "js"
     css_dir.mkdir()
